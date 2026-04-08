@@ -1,0 +1,2 @@
+curl -X GET http://localhost:5000/animais ^
+    -H "Authorization: Token bd5dda296c615e8ab0efdad555d6fe61b67042c5ec2b641e236476b7cd5c98b9"
